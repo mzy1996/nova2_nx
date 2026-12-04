@@ -1,0 +1,2158 @@
+[boot] === nova2_nx: NOVA 2 HD ===
+[boot] text relocations: patched through a writable alias (hardware)
+[heap] total 1024 MB, used 19 MB at start, heap region 1024 MB, heap 988 MB @ 0x5ce00000
+[svc] sm=0 applet=0 hid=0 time=0 fs=0 sdmc=0
+[boot] this icon (058CED9520FAF000) starts /switch/nova2_nx/nova2_nx.nro: this game's
+[config] present 0 zoom 0.820 offset 0,0 fbo 0
+[config] window auto, render_size 1024x768, language zh, 60 fps, look speed 1.00, touch on, boost on
+[time] realtime base 1796415682, local offset 28800 s (CST)
+[setup] build 202612042019; this icon's NRO (/switch/nova2_nx/nova2_nx.nro) carries build 202612042019
+[apk] NOVA 2 HD.apk: the game (5 MB)
+[apk] the game: NOVA 2 HD.apk
+[manifest] com.gameloft.android.GAND.GloftN2HP 1.0.5 (versionCode 105), 0 meta-data entries
+[boot] the APK: NOVA 2 HD.apk, com.gameloft.android.GAND.GloftN2HP 1.0.5 (105)
+[self] own process handle 0x283fa (from startup)
+[egl] before a context: vendor ? | renderer ? | version ?
+[egl] before a context: glMatrixMode 0x2b6e30d0, glGenFramebuffersOES 0x2b6e7df0, glLightfv 0x2b20c7d0, glTexEnvx 0x2b6f1f84
+[egl] eglGetDisplay -> 0x5d60a9d8
+[egl] eglInitialize -> 1 (EGL 0.0) err 0x0
+[egl] eglChooseConfig -> 1, 1 config(s)
+[egl] config: ES2 RGBA8888 D24S8
+[egl] handing the screen from the boot log to the game
+[egl] eglCreateWindowSurface -> 0x5db9ec58 err 0x0
+[egl] eglCreateContext(GLES 2) -> 0x61fb09e0 err 0x0
+[egl] eglMakeCurrent(0x5db9ec58, 0x61fb09e0) -> 1 err 0x0
+[gl] nouveau | NV120 | OpenGL ES 3.2 Mesa 20.1.0-rc3
+[egl] eglSwapInterval(1) -> 1
+[egl] with the context: vendor nouveau | renderer NV120 | version OpenGL ES 3.2 Mesa 20.1.0-rc3
+[egl] with the context: glMatrixMode 0x2b6e30d0, glGenFramebuffersOES 0x2b6e7df0, glLightfv 0x2b20c7d0, glTexEnvx 0x2b6f1f84
+[egl] GLES 2 context, 1280x720, 60 fps
+[so] libnova2.so writable at 0xa121000 (via 0x3c868000) for the hook phase
+[swp] 27 of 27 SWP instructions rewritten to 6 stub(s) in the text slack (192 bytes used of 1160)
+[layout] Is1024x768Res at 0xa34916c, was e59f3058 e59f2058 -> forcing true
+[pak] hooked CCustomPakReader::findFile at 0xa3e0a6c
+[layout] 854x480 rectangle pairs found in the module's data: 0
+[nova2] nova2_nx 0.0.1 (game 1.0.5)
+[nova2] libnova2.so (7530708 bytes) mapped at 0xa121000
+[sched] main thread: priority 44 -> 59, cores 0x1 -> 0x7 (ideal 0)
+[sched] self-test: 3 spinning threads at priority 59 ran on cores {0,1,2}
+[sched]   A (a core free): main thread's 10 ms sleeps took up to 10 ms -> it moved to the free core: OK
+[sched]   B (every core busy): up to 20 ms -> kernel time slicing OK
+[audio] audout open: 48000 Hz, 2 ch; 6 x 512-frame buffers
+[audio] self-test: OK (6/6 buffers returned in 25 ms)
+[pthread] condvar self-test (int32 WaitForAddress layout): timed wait OK (30 ms); signal without the mutex woke the waiter after 20 ms: OK
+[io] self-test: a file open for writing -- sized by name alone fails (fs result 0xe02); through its open handle worked (size 4096); stat by name 4096: OK (a file being written can be sized and checked)
+[jni] JNIEnv ready: 233 slots, 0 unimplemented
+[jni] classes.txt: 131 classes defined by the APK
+[nova2] JNI classes ready (Musicplayer yes, GLLive yes, DRM yes, installer yes)
+[nova2] running the engine's constructors
+[nova2] constructors done
+[trace] printf from libnova2.so+0x22854c: JNI_OnLoad called
+[stdout] JNI_OnLoad called
+[I/GLGame] JNI_OnLoad called
+[nova2] JNI_OnLoad -> 0x10004 (JNI_VERSION_1_4)
+[nova2] globals: mbAppRunning by name
+[nova2] engine namespace Java_com_gameloft_android_GAND_GloftN2HP_
+[nova2] data: gameloft/games/GloftN2HP (flat layout)
+[nova2] loose files: glsl.config=-1 soundsInfo.dat=-1 oconf.bar=320 InsTime=11 androidTrophy.dat=398
+[nova2] engine surface 1024x768, window 1280x720 (config render_size 8)
+[intro] sdmc:/switch/nova2_nx/intro.mjpeg: 2770 frames, 1024x768 at 30/1 fps
+[intro] GL ready, texture 1024x768
+[audio] mixer thread running (48000 Hz, priority 0x2a)
+[intro] audio 4432896 frames
+[applet] focus state (focus 1, mode 0)
+[gl] GL errors of context 1 are logged (the first 32)
+[egl] eglSwapBuffers #1 -> 1
+[input] controllers allowed: players 1-8 and handheld, any style (ok)
+[intro] done (1448 of 2770 frames)
+[nova2] GLResLoader.nativeInit
+[nova2] Musicplayer.nativeInitplayer
+[nova2] GLMediaPlayer.nativeGetTotalSounds / OfSameInstance
+[nova2] GLMediaPlayer.nativeInit
+[nova2] GLMediaPlayer.nativeSetStopOnMusic(0)
+[nova2] GLGame.nativeInit (Java callback ids)
+[D/NVThread] AttachCurrentThread: 0, 0x0x2b86a554
+[nova2] GLUtils$Device.nativeInit
+[I/GLGame] ADevice.cpp: Init
+[I/GLGame] ADevice.cpp: END Init
+[nova2] GameRenderer.nativeInit(1024, 768, 8) [language 8]
+[I/GLGame] jni_GameRenderer.c: Java_com_gameloft_android_GAND_GloftN2HP_GameRenderer_nativeInit
+[D/NVThread] AttachCurrentThread: 0, 0x0x2b86a554
+[jni] static com/gameloft/android/GAND/GloftN2HP/GLGame.getVersion()[B
+[trace] printf from libnova2.so+0x22854c: app_Android.appInitW[1024]H[768]
+[stdout] app_Android.appInitW[1024]H[768]
+[I/GLGame] app_Android.appInitW[1024]H[768]
+[trace] printf from libnova2.so+0x22854c: app_Android.appInit notifyAppStartUp 1
+[stdout] app_Android.appInit notifyAppStartUp 1
+[I/GLGame] app_Android.appInit notifyAppStartUp 1
+[gl] 2D zoom 0.820 -> viewport 1050x590 at 115,65 (window 1280x720, surface 1024x768)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glPixelStorei(0xd05, 1)
+[gl] scissor(0, 768, 0, 0) win 1024x768 surface 1024x768
+[gl] glScissor(0, 768, 0, 0)
+[gl] glTexImage2D(level 0, 128x128, ifmt 0x1908, fmt 0x1908, type 0x8034, pixels)
+[trace] printf from libnova2.so+0x22854c: app_Android.appInit notifyAppStartUp 2
+[stdout] app_Android.appInit notifyAppStartUp 2
+[I/GLGame] app_Android.appInit notifyAppStartUp 2
+[jni] static com/gameloft/android/GAND/GloftN2HP/GLGame.getHostName()[B
+[I/Deep Application::setCurrentDevice(const char* DeviceInfo)] MOTOROLA_CDMA_SHADOW
+[I/Deep ssupperCased_DeviceInfo=] MOTOROLA
+[I/Deep ------------------------------------------------------] --
+[I/Deep				isMotorolaDevice_854x480 = true] --
+[I/Deep ------------------------------------------------------] --
+[jni] static com/gameloft/android/GAND/GloftN2HP/GLGame.getTextureCompression()[B
+[jni] static com/gameloft/android/GAND/GloftN2HP/GLGame.isCheatEnable()I
+[I/BIA2-Debug] CAndroidSocket::Startup()
+[signal] handler for 13 set to 0x1 (from 0xa59add0)
+[jni] static com/gameloft/android/GAND/GloftN2HP/GLGame.getVersion()[B
+[io] fopen oconf.bar r -> ok
+[I/BIA2-Debug] CAndroidSocket::CAndroidSocket()
+[I/BIA2-Debug] [GetWebConfig] before String2Blob -> buffer = f|1|i|25921|v|1.0.5|
+
+[I/BIA2-Debug] SendByGet b=MXxm8LgFYutoYedF2XxmUaJl1Wh
+
+[I/BIA2-Debug] GLXPlayerHttp::sendByGet()
+
+[trace] printf from libnova2.so+0x22854c: Application::Init(glitch::IDevice* device) bbbbbbbbbbbbb111111111111
+[stdout] Application::Init(glitch::IDevice* device) bbbbbbbbbbbbb111111111111
+[I/GLGame] Application::Init(glitch::IDevice* device) bbbbbbbbbbbbb111111111111
+[io] fopen /sdcard/gameloft/games/GloftN2HP/sprites.gla rb -> ok
+[pak] first findFile on reader 0x65ce8440: 437 entries, fold=1 strip=1
+[pak]   [0] 2d_menu_elements.atc
+[pak]   [1] 2d_menu_elements.bsprite
+[pak]   [2] 2d_menu_elements_highres.atc
+[pak]   [3] 2d_menu_elements_highres.bsprite
+[pak]   [4] 2d_menu_elements_zeus.bsprite
+[pak]   [5] achiev_game_boss.atc
+[pak]   [6] achiev_game_boss.bsprite
+[pak]   [7] achiev_game_boss_highres.atc
+[pak]   [8] achiev_game_boss_highres.bsprite
+[pak]   [9] achiev_game_captain_awesome.atc
+[pak]   [10] achiev_game_captain_awesome.bsprite
+[pak]   [11] achiev_game_captain_awesome_highres.atc
+[pak]   [12] achiev_game_captain_awesome_highres.bsprite
+[pak]   [13] achiev_level_4x4_hater.atc
+[pak]   [14] achiev_level_4x4_hater.bsprite
+[pak]   [15] achiev_level_4x4_hater_highres.atc
+[pak]   [16] achiev_level_4x4_hater_highres.bsprite
+[pak]   [17] achiev_level_awakened.atc
+[pak]   [18] achiev_level_awakened.bsprite
+[pak]   [19] achiev_level_awakened_highres.atc
+[pak]   [20] achiev_level_awakened_highres.bsprite
+[pak]   [21] achiev_level_berserker.atc
+[pak]   [22] achiev_level_berserker.bsprite
+[pak]   [23] achiev_level_berserker_highres.atc
+[pak]   [24] achiev_level_berserker_highres.bsprite
+[pak]   [25] achiev_level_earth_protector.atc
+[pak]   [26] achiev_level_earth_protector.bsprite
+[pak]   [27] achiev_level_earth_protector_highres.atc
+[pak]   [28] achiev_level_earth_protector_highres.bsprite
+[pak]   [29] achiev_level_epic_win.atc
+[pak]   [30] achiev_level_epic_win.bsprite
+[pak]   [31] achiev_level_epic_win_highres.atc
+[pak] findFile("strings.gla") on 437 entries -> -1  <-- MISS
+[io] fopen /sdcard/gameloft/games/GloftN2HP/strings.gla rb -> ok
+[pak] findFile("effects.gla") on 437 entries -> -1  <-- MISS
+[pak] findFile("effects.gla") on 305 entries -> -1  <-- MISS
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] static android/media/AudioTrack.getMinBufferSize(III)I
+[jni] android/media/AudioTrack.<init>(IIIIII)V
+[pak] findFile("gameloft.bsprite") on 437 entries -> 248
+[at] init 44100 Hz, channelConfig 12, audioFormat 2, buffer 4096, mode 1
+[io] fopen /sdcard/gameloft/games/GloftN2HP/sprites.gla rb -> ok
+[jni] android/media/AudioTrack.play()V
+[pak] findFile("gameloft.atc") on 437 entries -> 247
+[audio] mixer thread running (48000 Hz, priority 0x2a)
+[io] fopen /sdcard/gameloft/games/GloftN2HP/sprites.gla rb -> ok
+[audio] AudioTrack stream started (44100 Hz -> 48000 Hz device)
+[I/ATC] ATC Texture Loading 0
+[jni] android/media/AudioTrack.write([BII)I
+[I/IMAGE-LOADER]  == ATC ==
+[at] write sig=([BII)I arg0=B size=4096
+[gl] ATC upload: fmt 0x8c92 256x256 level 0, 32768 bytes (4bpp would be 32768, 8bpp 65536)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] glPixelStorei(0xcf5, 4)
+[at] write sig=([BII)I arg0=B size=4096
+[gl] glPixelStorei(0xcf2, 0)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] glPixelStorei(0xcf3, 0)
+[at] write sig=([BII)I arg0=B size=4096
+[gl] glPixelStorei(0xcf4, 0)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC textures: decoded here (format 0x8c92, 256x256 level 0)
+[at] write sig=([BII)I arg0=B size=4096
+[jni] android/media/AudioTrack.write([BII)I
+[at] write sig=([BII)I arg0=B size=4096
+[jni] android/media/AudioTrack.write([BII)I
+[at] write sig=([BII)I arg0=B size=4096
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[atc] dumped 256x256 kind 0: 32768 bytes -> atc-raw.bin + atc-dec.bmp
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC -> RGBA upload started (target 0xde1 level 0 256x256)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 128x128 level 1, 8192 bytes (4bpp would be 8192, 8bpp 16384)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] glPixelStorei(0xcf5, 4)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] glPixelStorei(0xcf2, 0)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] glPixelStorei(0xcf3, 0)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 64x64 level 2, 2048 bytes (4bpp would be 2048, 8bpp 4096)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 32x32 level 3, 512 bytes (4bpp would be 512, 8bpp 1024)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 16x16 level 4, 128 bytes (4bpp would be 128, 8bpp 256)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 8x8 level 5, 32 bytes (4bpp would be 32, 8bpp 64)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 4x4 level 6, 8 bytes (4bpp would be 8, 8bpp 16)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 2x2 level 7, 8 bytes (4bpp would be 2, 8bpp 4)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] ATC upload: fmt 0x8c92 1x1 level 8, 8 bytes (4bpp would be 0, 8bpp 1)
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects_gl2.bdae") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects_gl2.bdae") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects_gl2.bdae") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/./DefaultEffects_gl2.bdae rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/. rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/. rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects.bdae") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects.bdae") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("./DefaultEffects.bdae") on 172 entries -> 24
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorVP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorVP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorVP.glsl") on 172 entries -> 149
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 4: 8 part(s), 276 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+attribute highp   vec4 Vertex;
+attribute lowp    vec4 Color0;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+varying	  lowp    vec4 vColor0;
+
+void main(void)
+{
+	vColor0 = Color0;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 4 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: []
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 260..276: 78 20 2a 20 56 65 72 74 65 78 3b 0d 0a 7d 0d 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 4 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorFP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorFP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitVertexColorFP.glsl") on 172 entries -> 147
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 5: 8 part(s), 105 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+varying	lowp vec4 vColor0;
+
+void main()
+{
+    gl_FragColor = vColor0;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 5 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 5 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorVP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorVP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorVP.glsl") on 172 entries -> 134
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 7: 8 part(s), 282 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+attribute highp   vec4 Vertex;
+uniform   lowp vec4 DiffuseColor;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+varying	  lowp vec4 vColor0;
+
+void main(void)
+{
+	vColor0 = DiffuseColor;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 7 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: []
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 266..282: 78 20 2a 20 56 65 72 74 65 78 3b 0d 0a 7d 0d 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 7 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorFP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorFP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitMaterialColorFP.glsl") on 172 entries -> 132
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 8: 8 part(s), 105 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+varying	lowp vec4 vColor0;
+
+void main()
+{
+    gl_FragColor = vColor0;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 8 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 8 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 10: 8 part(s), 182 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+attribute highp   vec4 Vertex;
+uniform   mediump mat4 WorldViewProjectionMatrix;
+void main(void)
+{
+    gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 10 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 10 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 11: 8 part(s), 92 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+void main(void)
+{
+    gl_FragColor = vec4(0.8, 0.3, 0.5, 1.0);
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 11 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 11 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 172 entries -> 138
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 13: 8 part(s), 1089 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+attribute highp   vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+attribute lowp    vec4 Color0;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying	  mediump vec3 vCoord0;
+#else
+varying	  mediump vec2 vCoord0;
+#endif
+varying	  lowp    vec4 vColor0;
+
+#ifdef TEXTURE_MATRIX
+uniform   mediump mat4 TextureMatrix;
+#endif
+
+void main(void)
+{
+#ifdef TEXTURE_MATRIX
+#    if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 1.0)).xyz;
+#    else
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 0.0, 1.0)).xy;
+#    endif
+#else
+	vCoord0 = TexCoord0;
+#endif
+	vColor0 = Color0;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 13 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#else]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 313..359: 65 63 33 20 54 65 78 43 6f 6f 72 64 30 3b 0d 0a 23 65 6c 73 65 0d 0a 61 74 74 72 69 62 75 74 65 20 6d 65 64 69 75 6d 70 20 76 65 63 32 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 13 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitTexturedFP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitTexturedFP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitTexturedFP.glsl") on 172 entries -> 145
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 14: 8 part(s), 1396 bytes (repaired):
+<<<
+#define GLITCH_OPENGLES_2
+
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES && TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#   undef TEXTURE_TYPE
+#   define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+varying	lowp vec4 vColor0;
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0) * vColor0;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0) * vColor0;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0) * vColor0;
+#else
+    gl_FragColor = texture2D(texture, vCoord0) * vColor0;
+#endif
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] repaired 1 stray ']' after a directive (the engine emits "#endif]")
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 14 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#endif]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 310..357: 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 65 6e 64 69 66 0d 0a 0d 0a 23 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 3d 3d 20 54 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 14 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitOneTextureAndVertexColorVP.glsl") on 172 entries -> 138
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 16: 8 part(s), 1089 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+attribute highp   vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+attribute lowp    vec4 Color0;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying	  mediump vec3 vCoord0;
+#else
+varying	  mediump vec2 vCoord0;
+#endif
+varying	  lowp    vec4 vColor0;
+
+#ifdef TEXTURE_MATRIX
+uniform   mediump mat4 TextureMatrix;
+#endif
+
+void main(void)
+{
+#ifdef TEXTURE_MATRIX
+#    if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 1.0)).xyz;
+#    else
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 0.0, 1.0)).xy;
+#    endif
+#else
+	vCoord0 = TexCoord0;
+#endif
+	vColor0 = Color0;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 16 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#else]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 313..359: 65 63 33 20 54 65 78 43 6f 6f 72 64 30 3b 0d 0a 23 65 6c 73 65 0d 0a 61 74 74 72 69 62 75 74 65 20 6d 65 64 69 75 6d 70 20 76 65 63 32 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 16 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("glsl.config") on 172 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitTexturedBlendTextureAlphaFP.glsl") on 437 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[pak] findFile("UnlitTexturedBlendTextureAlphaFP.glsl") on 305 entries -> -1  <-- MISS
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/effects.gla rb -> ok
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 17: 8 part(s), 313 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+uniform lowp    sampler2D texture;
+
+varying mediump vec2 vCoord0;
+varying	lowp    vec4 vColor0;
+
+void main()
+{
+    lowp vec4 texColor = texture2D(texture, vCoord0);
+    //gl_FragColor = vec4(texColor.rgb *  vColor0.rgb, texColor.a);
+    gl_FragColor = texColor *  vColor0;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 17 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 17 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[io] fopen /sdcard/gameloft/games/GloftN2HP/glsl.config rb -> MISSING
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 19: 8 part(s), 1111 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 2
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+attribute highp   vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+attribute lowp    vec4 Color0;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying	  mediump vec3 vCoord0;
+#else
+varying	  mediump vec2 vCoord0;
+#endif
+varying	  lowp    vec4 vColor0;
+
+#ifdef TEXTURE_MATRIX
+uniform   mediump mat4 TextureMatrix;
+#endif
+
+void main(void)
+{
+#ifdef TEXTURE_MATRIX
+#    if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 1.0)).xyz;
+#    else
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 0.0, 1.0)).xy;
+#    endif
+#else
+	vCoord0 = TexCoord0;
+#endif
+	vColor0 = Color0;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 19 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#else]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 335..381: 65 63 33 20 54 65 78 43 6f 6f 72 64 30 3b 0d 0a 23 65 6c 73 65 0d 0a 61 74 74 72 69 62 75 74 65 20 6d 65 64 69 75 6d 70 20 76 65 63 32 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 19 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 20: 8 part(s), 1418 bytes (repaired):
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 2
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES && TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#   undef TEXTURE_TYPE
+#   define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+varying	lowp vec4 vColor0;
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0) * vColor0;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0) * vColor0;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0) * vColor0;
+#else
+    gl_FragColor = texture2D(texture, vCoord0) * vColor0;
+#endif
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] repaired 1 stray ']' after a directive (the engine emits "#endif]")
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 20 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#endif]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 332..379: 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 65 6e 64 69 66 0d 0a 0d 0a 23 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 3d 3d 20 54 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 20 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 22: 8 part(s), 1089 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+attribute highp   vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+attribute lowp    vec4 Color0;
+
+uniform   highp   mat4 WorldViewProjectionMatrix;
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying	  mediump vec3 vCoord0;
+#else
+varying	  mediump vec2 vCoord0;
+#endif
+varying	  lowp    vec4 vColor0;
+
+#ifdef TEXTURE_MATRIX
+uniform   mediump mat4 TextureMatrix;
+#endif
+
+void main(void)
+{
+#ifdef TEXTURE_MATRIX
+#    if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 1.0)).xyz;
+#    else
+	vCoord0 = (TextureMatrix * vec4(TexCoord0, 0.0, 1.0)).xy;
+#    endif
+#else
+	vCoord0 = TexCoord0;
+#endif
+	vColor0 = Color0;
+	gl_Position = WorldViewProjectionMatrix * Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 22 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#else]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 313..359: 65 63 33 20 54 65 78 43 6f 6f 72 64 30 3b 0d 0a 23 65 6c 73 65 0d 0a 61 74 74 72 69 62 75 74 65 20 6d 65 64 69 75 6d 70 20 76 65 63 32 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 22 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 23: 8 part(s), 274 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+uniform lowp    sampler2D texture1;
+uniform lowp    sampler2D texture2;
+
+varying mediump vec2 vCoord0;
+varying	lowp vec4 vColor0;
+
+void main()
+{
+    gl_FragColor = texture2D(texture1, vCoord0) * texture2D(texture2, vCoord0) * vColor0;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 23 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 23 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 25: 8 part(s), 197 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+attribute highp   vec4 Vertex;
+attribute highp   vec2 Texcoord0;
+varying mediump vec2 vCoord0;
+
+void main(void)
+{
+	vCoord0 = Texcoord0;
+	gl_Position = Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 25 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 25 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 26: 8 part(s), 366 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+
+uniform lowp sampler2D texture0;
+uniform lowp sampler2D texture1;
+uniform lowp float interpolation;
+
+varying mediump vec2 vCoord0;
+
+void main()
+{
+    lowp vec4 texColor0 = texture2D(texture0, vCoord0);
+    lowp vec4 texColor1 = texture2D(texture1, vCoord0);
+    
+    gl_FragColor = mix(texColor0, texColor1, interpolation);
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 26 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [}]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 347..366: 6e 74 65 72 70 6f 6c 61 74 69 6f 6e 29 3b 0d 0a 7d 0d 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 26 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 28: 8 part(s), 898 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 0
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+attribute highp vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main(void)
+{
+	vCoord0 = TexCoord0;
+	gl_Position = Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 28 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 28 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 29: 8 part(s), 1487 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 0
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0);
+#else
+    gl_FragColor = texture2D(texture, vCoord0);
+#endif
+}
+
+>>[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 29 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 29 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 31: 8 part(s), 898 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 1
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+attribute highp vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main(void)
+{
+	vCoord0 = TexCoord0;
+	gl_Position = Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 31 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 31 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 32: 8 part(s), 1487 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 1
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0);
+#else
+    gl_FragColor = texture2D(texture, vCoord0);
+#endif
+}
+
+>>[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 32 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 32 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 34: 8 part(s), 898 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 2
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+attribute highp vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main(void)
+{
+	vCoord0 = TexCoord0;
+	gl_Position = Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 34 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 34 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 35: 8 part(s), 1487 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 2
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0);
+#else
+    gl_FragColor = texture2D(texture, vCoord0);
+#endif
+}
+
+>>[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 35 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 35 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 37: 8 part(s), 898 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 3
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+attribute highp vec4 Vertex;
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+attribute mediump vec3 TexCoord0;
+#else
+attribute mediump vec2 TexCoord0;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main(void)
+{
+	vCoord0 = TexCoord0;
+	gl_Position = Vertex;
+}
+
+>>>
+[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 37 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 37 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 38: 8 part(s), 1487 bytes:
+<<<
+#define GLITCH_OPENGLES_2
+#define TEXTURE_TYPE 3
+#define TEXTURE_2D 0
+#define TEXTURE_3D 1
+#define TEXTURE_CUBE_MAP 2
+#define TEXTURE_RECT 3
+
+#ifndef TEXTURE_TYPE
+#    define TEXTURE_TYPE TEXTURE_2D
+#endif
+
+#if GL_ES
+#    if TEXTURE_TYPE == TEXTURE_3D && !defined(GL_OES_texture_3D)
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    elif TEXTURE_TYPE == TEXTURE_RECT
+#        undef TEXTURE_TYPE
+#        define TEXTURE_TYPE TEXTURE_2D
+#    endif
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D
+#    if GL_ES
+#        extension GL_OES_texture_3D : enable
+#    endif
+uniform lowp    sampler3D texture;
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+uniform lowp    samplerCube texture;
+#elif TEXTURE_TYPE == TEXTURE_RECT
+#    if GL_ES
+#        error texture rectangle not supported with GLES2
+#    else
+#        extension GL_ARB_texture_rectangle : enable
+#    endif
+uniform lowp    sampler2DRect texture;
+#else
+uniform lowp    sampler2D texture;
+#endif
+
+#if TEXTURE_TYPE == TEXTURE_3D || TEXTURE_TYPE == TEXTURE_CUBE_MAP
+varying mediump vec3 vCoord0;
+#else
+varying mediump vec2 vCoord0;
+#endif
+
+void main()
+{
+#if TEXTURE_TYPE == TEXTURE_3D
+    gl_FragColor = texture3D(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_CUBE_MAP
+    gl_FragColor = textureCube(texture, vCoord0);
+#elif TEXTURE_TYPE == TEXTURE_RECT
+    gl_FragColor = texture2DRect(texture, vCoord0);
+#else
+    gl_FragColor = texture2D(texture, vCoord0);
+#endif
+}
+
+>>[jni] android/media/AudioTrack.write([BII)I
+[glsl]  shader 38 part 6: 1 byte(s): 0a 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15: [#        define TEXTURE_TYPE TEXTURE_2D]
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] line 15 bytes 307..387: 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 0d 0a 23 20 20 20 20 20 20 20 20 64 65 66 69 6e 65 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 54 45 58 54 55 52 45 5f 32 44 0d 0a 23 20 20 20 20 65 6c 69 66 20 54 45 58 54 55 52 45 5f 54 59 50 45 20 
+[jni] android/media/AudioTrack.write([BII)I
+[glsl] shader 38 compile status 1
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[gl] q1 arrays n=1  proj m0=0.000000 m5=0.000000 m13=0.0000  ortho 0x0
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 1 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_TEXTURE_2D)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 2 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_CLIENT_ACTIVE_TEXTURE)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 3 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_VERTEX_ARRAY)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 4 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_TEXTURE_COORD_ARRAY)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 5 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_COLOR_ARRAY)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 6 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHTING)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 7 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHT0)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 8 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_COLOR_MATERIAL)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 9 (context 1): GL_INVALID_OPERATION in unsupported function called (unsupported extension or deprecated function?)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] error 10 (context 1): GL_INVALID_ENUM in glGetFloatv(pname=GL_PROJECTION_MATRIX)
+[jni] android/media/AudioTrack.write([BII)I
+[gl] vp=115,65,1050,590 fbo=0
+[jni] android/media/AudioTrack.write([BII)I
+[gl] draw f=0 arrays n=1: u0 0/0(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[jni] android/media/AudioTrack.write([BII)I
+[jni] android/media/AudioTrack.write([BII)I
+[trace] printf from libnova2.so+0x22854c: app_Android.appInit notifyAppStartUp 3[jni] android/media/AudioTrack.write([BII)I
+
+[jni] android/media/AudioTrack.write([BII)I
+[stdout] app_Android.appInit notifyAppStartUp 3
+[jni] android/media/AudioTrack.write([BII)I
+[I/GLGame] app_Android.appInit notifyAppStartUp 3
+[jni] android/media/AudioTrack.write([BII)I
+[I/GLGame] jni_GameRenderer.c: END Java_com_gameloft_android_GAND_GloftN2HP_GameRenderer_nativeInit
+[jni] android/media/AudioTrack.write([BII)I
+[nova2] engine init done
+[nova2] GameRenderer.nativeResize(1024, 768)
+[gl] 2D zoom 0.820 -> viewport 1050x590 at 115,65 (window 1280x720, surface 1024x768)
+[nova2] GameGLSurfaceView.nativeResume
+[trace] printf from libnova2.so+0x22854c: ========================== ++++ appPause Function 
+[stdout] ========================== ++++ appPause Function 
+[I/GLGame] ========================== ++++ appPause Function 
+[trace] printf from libnova2.so+0x22854c: appPause Resume Signal
+[stdout] appPause Resume Signal
+[I/GLGame] appPause Resume Signal
+[I/INTERRUPT] appPause:ResumeEngine
+[W/VOX] Resume
+
+[E/VOX] Trying to resume a non-suspended engine
+
+[trace] printf from libnova2.so+0x22854c: ========================== ---- appPause Function 
+[stdout] ========================== ---- appPause Function 
+[I/GLGame] ========================== ---- appPause Function 
+[nova2] resumed, frame loop
+[input] controllers allowed: players 1-8 and handheld, any style (ok)
+[input] rt_pad_setup -> 0x0
+[input] HUD 854x480: stick (145,360) r125, fire (725,352), aim (814,440), crouch (40,440)
+[trace] printf from libnova2.so+0x22854c: ========================== ++++ appRender Interrupt Action  
+[stdout] ========================== ++++ appRender Interrupt Action  
+[I/GLGame] ========================== ++++ appRender Interrupt Action  
+[I/INTERRUPT] appRender Executing OnInterruptResume with Draw:0
+[I/INTERRUPT] OnInterruptResume 1 m_nTexturesCount:0
+[trace] printf from libnova2.so+0x22854c: ========================== ---- appRender Interrupt Action  
+[stdout] ========================== ---- appRender Interrupt Action  
+[I/GLGame] ========================== ---- appRender Interrupt Action  
+[scale] pass disabled: the engine is ES 2 and the GPU scales the viewport
+[boost] start-up: 50858 ms at 1785 MHz, until the first picture; file reads 0 (0 KB, 0 ms)
+[nova2] frame 1: render 11911 us
+[nova2] the engine reports its app loop running at frame 1
+[nova2] first frame presented
+[nova2] frame 2: render 2274 us
+[nova2] frame 3: render 7462 us
+[nova2] frame 4: render 14234 us
+[I/Vijay] GetEffectsManager()->Deserialize(effects.bin)
+[frame] frame 1453 took 1368 ms
+[nova2] frame 5: render 1368206 us
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c93 1332x1332 level 0, 1774224 bytes (4bpp would be 887112, 8bpp 1774224)
+[atc] dumped 1332x1332 kind 1: 1774224 bytes -> atc-raw1.bin + atc-dec1.bmp
+[gl] ATC upload: fmt 0x8c93 666x666 level 1, 446224 bytes (4bpp would be 221778, 8bpp 443556)
+[gl] ATC upload: fmt 0x8c93 333x333 level 2, 112896 bytes (4bpp would be 55444, 8bpp 110889)
+[gl] q2 arrays n=1  proj m0=0.000000 m5=0.000000 m13=0.0000  ortho 0x0
+[gl] error 11 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_TEXTURE_2D)
+[gl] error 12 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_CLIENT_ACTIVE_TEXTURE)
+[gl] error 13 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_VERTEX_ARRAY)
+[gl] error 14 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_TEXTURE_COORD_ARRAY)
+[gl] error 15 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_COLOR_ARRAY)
+[gl] error 16 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHTING)
+[gl] error 17 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHT0)
+[gl] error 18 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_COLOR_MATERIAL)
+[gl] error 19 (context 1): GL_INVALID_OPERATION in unsupported function called (unsupported extension or deprecated function?)
+[gl] error 20 (context 1): GL_INVALID_ENUM in glGetFloatv(pname=GL_PROJECTION_MATRIX)
+[gl] error 21 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_TEXTURE_2D)
+[gl] error 22 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_TEXTURE_2D)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=5 arrays n=1: u0 0/4(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c93 2048x1024 level 0, 2097152 bytes (4bpp would be 1048576, 8bpp 2097152)
+[atc] dumped 2048x1024 kind 1: 2097152 bytes -> atc-raw2.bin + atc-dec2.bmp
+[gl] ATC upload: fmt 0x8c93 1024x512 level 1, 524288 bytes (4bpp would be 262144, 8bpp 524288)
+[gl] ATC upload: fmt 0x8c93 512x256 level 2, 131072 bytes (4bpp would be 65536, 8bpp 131072)
+[gl] ATC upload: fmt 0x8c93 256x128 level 3, 32768 bytes (4bpp would be 16384, 8bpp 32768)
+[gl] q3 arrays n=1  proj m0=0.000000 m5=0.000000 m13=0.0000  ortho 0x0
+[gl] error 23 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_TEXTURE_2D)
+[gl] error 24 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_CLIENT_ACTIVE_TEXTURE)
+[gl] error 25 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_VERTEX_ARRAY)
+[gl] error 26 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_TEXTURE_COORD_ARRAY)
+[gl] error 27 (context 1): GL_INVALID_ENUM in glGetIntegerv(pname=GL_COLOR_ARRAY)
+[gl] error 28 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHTING)
+[gl] error 29 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_LIGHT0)
+[gl] error 30 (context 1): GL_INVALID_ENUM in glIsEnabled(GL_COLOR_MATERIAL)
+[gl] error 31 (context 1): GL_INVALID_OPERATION in unsupported function called (unsupported extension or deprecated function?)
+[gl] error 32 (context 1): GL_INVALID_ENUM in glGetFloatv(pname=GL_PROJECTION_MATRIX)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=5 arrays n=1: u0 0/5(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[gl] 34 GL errors so far; the rest are not logged
+[frame] frame 1454 took 8170 ms
+[nova2] frame 6: render 8165520 us
+[gl] matrix 1: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q4 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 2: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q5 elems n=36  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 3: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q6 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 4: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q7 elems n=30  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 5: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q8 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 6: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q9 elems n=36  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 7: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q10 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 8: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q11 elems n=30  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 9: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q12 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 10: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q13 elems n=18  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 11: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q14 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] matrix 12: m0=0.001953 m5=-0.002604 m11=0.000 -> 1024x-768
+[gl] q15 elems n=36  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] q16 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] q17 elems n=30  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[gl] q18 elems n=6  proj m0=0.001953 m5=-0.002604 m13=0.9990  ortho 1024x-768
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c93 1024x1024 level 0, 1048576 bytes (4bpp would be 524288, 8bpp 1048576)
+[atc] dumped 1024x1024 kind 1: 1048576 bytes -> atc-raw3.bin + atc-dec3.bmp
+[gl] ATC upload: fmt 0x8c93 512x512 level 1, 262144 bytes (4bpp would be 131072, 8bpp 262144)
+[gl] ATC upload: fmt 0x8c93 256x256 level 2, 65536 bytes (4bpp would be 32768, 8bpp 65536)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=16 arrays n=1: u0 0/6(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c93 512x256 level 0, 131072 bytes (4bpp would be 65536, 8bpp 131072)
+[gl] ATC upload: fmt 0x8c93 256x128 level 1, 32768 bytes (4bpp would be 16384, 8bpp 32768)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=16 arrays n=1: u0 0/7(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[frame] frame 1465 took 3270 ms
+[nova2] frame 17: render 3270034 us
+[nova2] 17 frames, 1.2 fps, app running
+[audio] submits 5890, underruns 1, dropped 0, 0 samples cached
+[I/BIA2-Debug] XSocket::Run() err = 2 
+
+[I/BIA2-Debug] GLXPlayerWebComponent::Cancel()!!
+
+[trace] printf from libnova2.so+0x22854c: filePath = /data/data/com.gameloft.android.GAND.GloftN2HP/serverConfig.sav
+[stdout] filePath = /data/data/com.gameloft.android.GAND.GloftN2HP/serverConfig.sav
+[I/GLGame] filePath = /data/data/com.gameloft.android.GAND.GloftN2HP/serverConfig.sav
+[I/BIA2-Debug] [GLXPlayerSereverConfig] loadConfigFromLocal - serverConfig.sav not found 
+
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/8(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[glsl] shader 40 compile status 1
+[glsl] shader 41 compile status 1
+[glsl] shader 43 compile status 1
+[glsl] shader 44 compile status 1
+[glsl] shader 46 compile status 1
+[glsl] shader 47 compile status 1
+[glsl] shader 49 compile status 1
+[glsl] shader 50 compile status 1
+[glsl] shader 52 compile status 1
+[glsl] shader 53 compile status 1
+[glsl] shader 55 compile status 1
+[glsl] shader 56 compile status 1
+[glsl] shader 58 compile status 1
+[glsl] shader 59 compile status 1
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c92 1024x1024 level 0, 524288 bytes (4bpp would be 524288, 8bpp 1048576)
+[gl] ATC upload: fmt 0x8c92 512x512 level 1, 131072 bytes (4bpp would be 131072, 8bpp 262144)
+[gl] ATC upload: fmt 0x8c92 256x256 level 2, 32768 bytes (4bpp would be 32768, 8bpp 65536)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/9(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c92 256x256 level 0, 32768 bytes (4bpp would be 32768, 8bpp 65536)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/10(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] ATC upload: fmt 0x8c92 1024x1024 level 0, 524288 bytes (4bpp would be 524288, 8bpp 1048576)
+[gl] ATC upload: fmt 0x8c92 512x512 level 1, 131072 bytes (4bpp would be 131072, 8bpp 262144)
+[gl] ATC upload: fmt 0x8c92 256x256 level 2, 32768 bytes (4bpp would be 32768, 8bpp 65536)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/11(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/12(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/13(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/14(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[glsl] shader 61 compile status 1
+[glsl] shader 62 compile status 1
+[glsl] shader 64 compile status 1
+[glsl] shader 65 compile status 1
+[glsl] shader 67 compile status 1
+[glsl] shader 68 compile status 1
+[glsl] shader 70 compile status 1
+[glsl] shader 71 compile status 1
+[glsl] shader 73 compile status 1
+[glsl] shader 74 compile status 1
+[I/GLITCH] - Error - File not found   -
+
+[I/GLITCH] 
+
+[I/GLITCH] ----------------------------
+
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=28 arrays n=1: u0 0/15(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[glsl] shader 76 compile status 1
+[glsl] shader 77 compile status 1
+[frame] frame 1477 took 1158 ms
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/16(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/17(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/18(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/19(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/20(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/21(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/22(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/23(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/24(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/25(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/26(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=41 arrays n=1: u0 0/27(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[frame] frame 1490 took 789 ms
+[glsl] shader 79 compile status 1
+[glsl] shader 80 compile status 1
+[gl] glViewport(0, 0, 1024, 1024)
+[gl] glTexImage2D(level 0, 1024x1024, ifmt 0x1908, fmt 0x1908, type 0x1401, null)
+[gl] glViewport(0, 0, 960, 640)
+[gl] 2D zoom 0.820 -> viewport 1050x590 at 115,65 (window 1280x720, surface 1024x768)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 1024, 1024)
+[gl] glTexImage2D(level 0, 1024x1024, ifmt 0x1908, fmt 0x1908, type 0x1401, null)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 1024, 1024)
+[gl] glTexImage2D(level 0, 1024x1024, ifmt 0x1908, fmt 0x1908, type 0x1401, null)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=46 elements n=6: u0 0/5(0x0) u1 0/0(0x0) active 0x84c7 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 114127987971407933865984.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[frame] frame 1495 took 157 ms
+[I/ATC] ATC Texture Loading 0
+[I/IMAGE-LOADER]  == ATC ==
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=53 arrays n=1: u0 0/31(0x0) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 0.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[frame] frame 1502 took 130 ms
+[input] panel touch seen (1 contact(s))
+[input] touch rect was (0, 0)..(1024, 768)
+[input] touch rect set to (0, 0)..(1024, 768)
+[input] engine: g_TouchScreen=0x65cb1140 m_scaleFactor=1.0000
+[input] touch id 0 at 143,520 type 0 (engine space 1024x768)
+[input] engine: g_TouchScreen=0x65cb1140 m_scaleFactor=1.0000
+[input] touch id 0 at 152,521 type 6 (engine space 1024x768)
+[input] engine: g_TouchScreen=0x65cb1140 m_scaleFactor=1.0000
+[input] touch id 0 at 157,523 type 6 (engine space 1024x768)
+[input] engine: g_TouchScreen=0x65cb1140 m_scaleFactor=1.0000
+[input] touch id 0 at 163,524 type 6 (engine space 1024x768)
+[input] touch id 0 at 164,527 type 6 (engine space 1024x768)
+[input] touch id 0 at 163,528 type 6 (engine space 1024x768)
+[input] touch id 0 at 161,528 type 6 (engine space 1024x768)
+[input] touch id 0 at 158,528 type 6 (engine space 1024x768)
+[input] touch id 0 at 158,528 type 3 (engine space 1024x768)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glTexImage2D(level 0, 1x1, ifmt 0x1908, fmt 0x1908, type 0x1401, pixels)
+[gl] tex 1x1 type 0x1401 avg RGB 255,0,128
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=248 elements n=6: u0 0/32(1x1) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 145578821925954264236032.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[gl] vp=115,65,1050,590 fbo=0
+[gl] draw f=248 elements n=6: u0 0/28(1024x1024) u1 0/0(0x0) active 0x84c0 cli 0x0 arrays vtx 0 texc 0 col 0 light 0 light0 0 cm 0 depth 0 blend 1 proj11 37732887060366925758464.00; vptr 0x0 (0/0) tptr 0x0 (0/0) cptr 0x0 (0/0)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glViewport(0, 0, 960, 640)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glViewport(115, 65, 1050, 590)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[gl] glFramebufferTexture2D(0x8ce0, 0xde1, 28, 0, 0x0) -> error 0x500 (from 0xa76f894)
+[nova2] 496 frames, 47.8 fps, app running
+[audio] submits 6829, underruns 1, dropped 0, 0 samples cached
+[nova2] 1097 frames, 60.0 fps, app running
+[audio] submits 7768, underruns 1, dropped 0, 0 samples cached
+[nova2] 1697 frames, 60.0 fps, app running
+[audio] submits 8706, underruns 1, dropped 0, 0 samples cached
+[nova2] 2298 frames, 60.0 fps, app running
+[audio] submits 9645, underruns 1, dropped 0, 0 samples cached
+[nova2] 2898 frames, 60.0 fps, app running
+[audio] submits 10582, underruns 1, dropped 0, 0 samples cached
+[nova2] 3499 frames, 60.0 fps, app running
+[audio] submits 11521, underruns 1, dropped 0, 0 samples cached
+[nova2] 4100 frames, 60.0 fps, app running
+[audio] submits 12460, underruns 1, dropped 0, 0 samples cached
+[nova2] 4701 frames, 60.0 fps, app running
+[audio] submits 13399, underruns 1, dropped 0, 0 samples cached
+[nova2] 5301 frames, 60.0 fps, app running
+[audio] submits 14337, underruns 1, dropped 0, 0 samples cached
+[input] first pad input: buttons 0x80 sticks 0.00 0.00 0.00 0.00 (Joy-Cons, attached)
+[input] touch id 23 at 953,216 type 0 (engine space 1024x768)
+[input] touch id 23 at 953,216 type 6 (engine space 1024x768)
+[input] touch id 23 at 953,216 type 6 (engine space 1024x768)
+[input] touch id 23 at 953,216 type 3 (engine space 1024x768)

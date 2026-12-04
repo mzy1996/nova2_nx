@@ -1,0 +1,54 @@
+# native method inventory for com.gameloft.android.GAND.GloftN2HP
+# source: work/apk/classes.dex (androguard 4.1.4, DEX v035)
+# format: class|descriptor|name|signature|static_or_instance
+# total: 26 native declarations in 8 classes
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GLGame;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeAccelerometer(FFF)V|nativeAccelerometer|(FFF)V|instance
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeCanInterrupt()I|nativeCanInterrupt|()I|instance
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeEnd()V|nativeEnd|()V|instance
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeInit()V|nativeInit|()V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeOrientation(FFF)V|nativeOrientation|(FFF)V|instance
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeSetOnKeyDown(I)V|nativeSetOnKeyDown|(I)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeSetOnKeyUp(I)V|nativeSetOnKeyUp|(I)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeTouchMoved(III)V|nativeTouchMoved|(III)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeTouchPressed(III)V|nativeTouchPressed|(III)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLGame;|nativeTouchReleased(III)V|nativeTouchReleased|(III)V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GLMediaPlayer;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GLMediaPlayer;|nativeGetTotalSounds()I|nativeGetTotalSounds|()I|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLMediaPlayer;|nativeGetTotalSoundsOfSameInstance()I|nativeGetTotalSoundsOfSameInstance|()I|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLMediaPlayer;|nativeInit()V|nativeInit|()V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GLMediaPlayer;|nativeSetStopOnMusic(I)V|nativeSetStopOnMusic|(I)V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GLResLoader;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GLResLoader;|nativeInit()V|nativeInit|()V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GLUtils/Device;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GLUtils/Device;|nativeInit()V|nativeInit|()V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GLiveMain;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GLiveMain;|nativeInit()V|nativeInit|()V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GameGLSurfaceView;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GameGLSurfaceView;|nativePause()V|nativePause|()V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GameGLSurfaceView;|nativeResume()V|nativeResume|()V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GameGLSurfaceView;|nativeSafePause()V|nativeSafePause|()V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;|nativeDestroy()V|nativeDestroy|()V|instance
+Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;|nativeInit(III)V|nativeInit|(III)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;|nativeRender()V|nativeRender|()V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;|nativeResize(II)V|nativeResize|(II)V|static
+Lcom/gameloft/android/GAND/GloftN2HP/GameRenderer;|onKeyboardFinish()V|onKeyboardFinish|()V|static
+#
+# Lcom/gameloft/android/GAND/GloftN2HP/IGPActivity;
+#
+Lcom/gameloft/android/GAND/GloftN2HP/IGPActivity;|nativeInit()V|nativeInit|()V|static

@@ -1,0 +1,38 @@
+build/
+*.elf
+*.nsp
+*.build
+*.nacp
+*.nro
+launcher/build/
+launcher/romfs/*.nsp
+work/
+dist/*.zip
+# nothing of the game is tracked
+*.apk
+gameloft/
+_*_sym.txt
+# derived from the player's own video, never committed
+*.mjpeg
+*.mov
+
+# reference material that must not be published
+*.ipa
+*.7z
+*.apk
+
+
+# media and dump artefacts (the player's own game files, and bring-up output)
+*.mp4
+*.m4v
+*.bmp
+*.bin
+portlibs32/lib/*.a
+portlibs32/lib/*.so
+
+
+# anything the game or the user brought into the working directory
+*.zip
+2026*.jpg
+*.txt
+

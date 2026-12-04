@@ -1,0 +1,27 @@
+
+[crash] ===== data abort (0x101) in thread 5408 =====
+[crash] pc  2fa0e60c  nova2_nx+0xe60c
+[crash] lr  962772a0  ?
+[crash] far 544c5073  esr 92000005  pstate 20000000
+[crash] r0  00000000 r1  3007ff94 r2  544c5073 r3  00000000
+[crash] r4  1aaf6000 r5  1a5f9944 r6  544c5073 r7  00000000
+[crash] r8  000001ea r9  0000008d r10 00000000 r11 00000174
+[crash] r12 1a5f9944
+[crash] sp  2f656798
+[crash] insn e5921000
+[crash]   #0  2ff05d28  nova2_nx+0x505d28
+[crash]   #1  2fa0ebb8  nova2_nx+0xebb8
+[crash]   #2  2fa0f870  nova2_nx+0xf870
+[crash]   #3  2ff2214c  nova2_nx+0x52214c
+[crash]   #4  2fefd9a0  nova2_nx+0x4fd9a0
+[crash]   #5  2ff2214c  nova2_nx+0x52214c
+[crash]   #6  2fefd8b0  nova2_nx+0x4fd8b0
+[crash]   #7  2ff511dc  nova2_nx+0x5511dc
+[crash]   #8  2ff13084  nova2_nx+0x513084
+[crash]   #9  2fa1aa9c  nova2_nx+0x1aa9c
+[crash]   #10 1a5fb518  libnova2.so+0x225518 (Java_com_gameloft_android_GAND_GloftN2HP_GameRenderer_nativeRender+0x0)
+[crash]   #11 1ab0d610  libnova2.so+0x737610
+[crash]   #12 1a5f9c9c  libnova2.so+0x223c9c (Java_com_gameloft_android_GAND_GloftN2HP_GLMediaPlayer_nativeInit+0x0)
+[crash]   #13 1a5f99bc  libnova2.so+0x2239bc (Java_com_gameloft_android_GAND_GloftN2HP_GLGame_nativeInit+0x0)
+[crash]   #14 1a5fb534  libnova2.so+0x225534 (Java_com_gameloft_android_GAND_GloftN2HP_GameRenderer_nativeInit+0x0)
+[crash]   #15 1a5fb528  libnova2.so+0x225528 (Java_com_gameloft_android_GAND_GloftN2HP_GameRenderer_nativeResize+0x0)

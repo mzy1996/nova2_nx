@@ -1,0 +1,10 @@
+prefix=/j/6209e33a1e2f044f985e059d72c07f8d/MC2BP_NX/deps/mesa32/prefix
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: glesv2
+Description: Mesa OpenGL ES 2.0 library
+Version: 20.1.0-rc3
+Requires: glapi
+Libs: -L${libdir} -lGLESv2 -lm
+Cflags: -I${includedir}

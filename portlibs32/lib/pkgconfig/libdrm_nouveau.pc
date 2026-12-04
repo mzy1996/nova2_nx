@@ -1,0 +1,10 @@
+prefix=/j/6209e33a1e2f044f985e059d72c07f8d/MC2BP_NX/deps/mesa32/prefix
+exec_prefix=${prefix}
+includedir=${prefix}/include
+libdir=${exec_prefix}/lib
+
+Name: libdrm_nouveau
+Description: Compatibility shim for nouveau <-> Switch nvservices interaction
+Version: 9.9.99
+Libs: -L${libdir} -ldrm_nouveau
+Cflags: -I${includedir}
